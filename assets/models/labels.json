@@ -1,0 +1,5 @@
+{
+  "class_names": ["Healthy", "Diseased", "Pest Damage"],
+  "num_classes": 3,
+  "model_info": "ShuffleNetV2 x1.0 - Tea Leaf Classifier"
+}
